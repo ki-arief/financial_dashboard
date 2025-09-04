@@ -111,12 +111,14 @@ def revenue_trend(symbol: str, financials: pd.DataFrame):
 
     {data_sample}
 
-    Buat sebuah skrip Python menggunakan matplotlib untuk menghasilkan histogram. 
+    Buat sebuah skrip Python menggunakan matplotlib untuk menghasilkan line plot. 
     Instruksi:
     - Sumbu X adalah 'date'
     - Sumbu Y adalah 'revenue'
+    - PENTING: Simpan plot ke dalam variabel bernama `fig`. Contoh: `fig, ax = plt.subplots()`
 
     Tulis HANYA kode Python yang bisa langsung dieksekusi. Jangan sertakan penjelasan apapun.
+    
 
     """
     code = clean_python_code(llm.invoke(prompt).content)
@@ -179,3 +181,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
